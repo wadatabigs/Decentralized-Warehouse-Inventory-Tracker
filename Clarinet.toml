@@ -9,6 +9,11 @@ requirements = []
 path = 'contracts/Decentralized-Warehouse-Inventory-Tracker.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.inventory-alerts]
+path = 'contracts/inventory-alerts.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
