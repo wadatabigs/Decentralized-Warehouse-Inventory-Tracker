@@ -1,0 +1,38 @@
+[project]
+name = 'Decentralized-Warehouse-Inventory-Tracker'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Decentralized-Warehouse]
+path = 'contracts/Decentralized-Warehouse-Inventory-Tracker.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.inventory-alerts]
+path = 'contracts/inventory-alerts.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.inventory-reservations]
+path = 'contracts/inventory-reservations.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.inventory-batch-operations]
+path = 'contracts/inventory-batch-operations.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
